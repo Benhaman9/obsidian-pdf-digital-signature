@@ -1,5 +1,16 @@
 # Firma Digital PDF para Obsidian
 
+## Inicio rápido: firma una copia y verifícala
+
+1. En **Obsidian de escritorio (1.13.0 o posterior)**, busca **Firma Digital PDF** (PDF Digital Signature) en **Ajustes → Plugins de la comunidad**, instálalo y actívalo. Usa primero un PDF de prueba.
+2. En los ajustes del plugin, elige **Firma de integridad**. Para ensayar, selecciona **Crear certificado autofirmado**. También puedes configurar tu certificado PKCS#12 (`.p12` o `.pfx`) y su contraseña. Guarda el certificado fuera de las carpetas sincronizadas y no lo compartas junto al PDF.
+3. Desde la paleta, ejecuta **Firmar digitalmente un PDF existente...**. Elige el archivo, revisa qué certificado se usará y confirma. Se crea una copia `.signed.pdf`; el original queda intacto.
+4. Abre la copia y ejecuta **Comprobar integridad de la firma de un PDF**. Revisa tanto la validez de la firma como la cobertura del archivo actual. Para comprobarlo con otra herramienta, ejecuta `pdfsig -nocert ruta/al/archivo.signed.pdf` (Poppler). En la muestra intacta se espera **Signature is Valid** y **Total document signed**.
+
+**Si exportaste con otro plugin**, deja que termine de guardar y firma después con el comando manual. La firma automática es para el flujo de exportación nativo compatible de Obsidian. Combina, edita o rellena el PDF antes de firmarlo.
+
+[Compara el PDF original y la copia firmada sin instalar el plugin](docs/signing-demo/README.md). La opción `-nocert` omite la validación del certificado. Un certificado autofirmado de prueba puede figurar como no confiable aunque la firma sea íntegra; eso no demuestra la identidad ni la validez legal.
+
 ## Cambios en 1.2.0
 
 En una instalación nueva, elige expresamente Firma de integridad o Certificar antes de firmar; la elección se recuerda. Se conservan las elecciones ya guardadas. Certificar solicita que no se permitan cambios posteriores mediante DocMDP P=1; los lectores compatibles evalúan esa política, aunque otros programas pueden editar el PDF.
@@ -91,7 +102,7 @@ La firma permite comprobar si el contenido firmado ha cambiado. La confianza en 
 
 ## 🛠️ Instalación
 
-### Método 1: Plugins Comunitarios de Obsidian (Recomendado tras su aprobación)
+### Método 1: Plugins Comunitarios de Obsidian (Recomendado)
 1. Ve a **Ajustes** ➔ **Community plugins** (Plugins de la comunidad).
 2. Busca **PDF Digital Signature**.
 3. Haz clic en **Instalar** y luego en **Activar**.
