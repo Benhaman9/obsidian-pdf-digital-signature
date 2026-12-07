@@ -1,5 +1,16 @@
 # PDF Digital Signature for Obsidian
 
+## Quick start: sign a copy and verify it
+
+1. On Obsidian desktop (1.13.0 or newer), install **PDF Digital Signature** from **Settings → Community plugins** and enable it. Use a disposable PDF for this walkthrough.
+2. In the plugin settings, choose **Integrity signature**. Select **Create self-signed certificate** for this test, or configure an existing PKCS#12 certificate (`.p12` or `.pfx`) and its password. Keep the certificate outside synced folders and never share it with the PDF.
+3. Run **Digitally sign an existing PDF...** from the command palette. Select the unsigned PDF, review the file and certificate, and confirm. The plugin creates a separate `.signed.pdf` copy and leaves the original unchanged. This works for PDFs made by Obsidian or another app; it does not require the native export integration.
+4. Open the signed copy and run **Check PDF signature integrity**. Check both the signature integrity and whether it covers the complete current file. As an independent check, run `pdfsig -nocert path/to/file.signed.pdf` (Poppler). For the untouched demo, expect **Signature is Valid** and **Total document signed**.
+
+The `-nocert` check deliberately skips certificate validation. A self-signed test certificate may show an unknown issuer in a viewer even when the signature is intact. Neither check proves who signed the PDF, establishes legal validity, or replaces any requirements set by your recipient.
+
+**En español (paleta y ajustes):** **Firma de integridad** → **Crear certificado autofirmado** (solo para la prueba) → **Firmar digitalmente un PDF existente...** → **Comprobar integridad de la firma de un PDF** sobre la copia firmada.
+
 ## Changes in 1.2.5
 
 Requires Obsidian 1.13.0 or newer, matching the declarative settings refresh API used by this plugin. An independent TypeScript-symbol compatibility check now runs before every build and release; feature guards and ESLint suppression comments cannot bypass it. Historical releases retain their original minimum versions in versions.json.
@@ -97,7 +108,7 @@ The signature allows a PDF reader to check whether the signed content has change
 
 ## 🛠️ Installation
 
-### Method 1: Obsidian Community Plugins (Recommended once approved)
+### Method 1: Obsidian Community Plugins (Recommended)
 1. Open Obsidian **Settings** ➔ **Community plugins**.
 2. Search for **PDF Digital Signature**.
 3. Click **Install**, then **Enable**.
