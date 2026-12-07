@@ -7,6 +7,8 @@
 3. Run **Digitally sign an existing PDF...** from the command palette. Select the unsigned PDF, review the file and certificate, and confirm. The plugin creates a separate `.signed.pdf` copy and leaves the original unchanged. This works for PDFs made by Obsidian or another app; it does not require the native export integration.
 4. Open the signed copy and run **Check PDF signature integrity**. Check both the signature integrity and whether it covers the complete current file. As an independent check, run `pdfsig -nocert path/to/file.signed.pdf` (Poppler). For the untouched demo, expect **Signature is Valid** and **Total document signed**.
 
+**PDFs exported by another plugin:** export first, then sign the saved PDF with the manual command above. Automatic signing applies to Obsidian’s supported native export flow, not every PDF an extension writes. If you intend to edit, fill, or combine documents, do that before signing; then share the verified signed copy.
+
 The `-nocert` check deliberately skips certificate validation. A self-signed test certificate may show an unknown issuer in a viewer even when the signature is intact. Neither check proves who signed the PDF, establishes legal validity, or replaces any requirements set by your recipient.
 
 **En español (paleta y ajustes):** **Firma de integridad** → **Crear certificado autofirmado** (solo para la prueba) → **Firmar digitalmente un PDF existente...** → **Comprobar integridad de la firma de un PDF** sobre la copia firmada.
