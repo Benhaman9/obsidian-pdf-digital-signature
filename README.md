@@ -13,6 +13,8 @@ The `-nocert` check deliberately skips certificate validation. A self-signed tes
 
 **En español (paleta y ajustes):** **Firma de integridad** → **Crear certificado autofirmado** (solo para la prueba) → **Firmar digitalmente un PDF existente...** → **Comprobar integridad de la firma de un PDF** sobre la copia firmada.
 
+[Try a signed PDF before installing](docs/signing-demo/README.md): compare the original and the signed copy in your own reader.
+
 ## Changes in 1.2.5
 
 Requires Obsidian 1.13.0 or newer, matching the declarative settings refresh API used by this plugin. An independent TypeScript-symbol compatibility check now runs before every build and release; feature guards and ESLint suppression comments cannot bypass it. Historical releases retain their original minimum versions in versions.json.
