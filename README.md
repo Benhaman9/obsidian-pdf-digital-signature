@@ -178,6 +178,10 @@ guards, not a total process-memory or CPU limit on every PDF feature.
 
 This desktop plugin uses Node filesystem APIs to sign the export destination selected by the user and to read the configured PKCS#12 certificate, including paths outside the vault. New certificate locations default outside the vault to reduce accidental sync exposure. The fallback PDF picker enumerates vault file paths and filters them to PDFs; it does not read every file's contents. Signing, certificate generation, and signature inspection run locally without network requests.
 
+## Help test your PDF viewer
+
+[Try the public sample PDFs](docs/signing-demo) and [report what your viewer shows](https://github.com/Benhaman9/obsidian-pdf-digital-signature/issues/new?template=viewer-compatibility.md). Both passing and failing results are useful. Include your viewer and version, and distinguish document integrity from certificate trust. Use only the public samples or synthetic files, never private documents or keys.
+
 ## Build and release checks
 
 Use Node 24, then run `npm ci`, `npm run lint`, `npm run typecheck`, `npm run check:api`, `npm run build`, and `npm test`. The official Obsidian ESLint configuration is checked with zero warnings. The build rejects an installed `node-forge` version that differs from the pinned dependency, so stale dependencies cannot silently enter a release.
