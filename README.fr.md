@@ -49,7 +49,9 @@ Références : [ETSI PAdES](https://www.etsi.org/deliver/etsi_EN/319100_319199/3
 
 ## Installation
 
-Téléchargez `main.js`, `manifest.json` et `styles.css` depuis les [versions publiées](https://github.com/Benhaman9/obsidian-pdf-digital-signature/releases). Copiez-les dans `.obsidian/plugins/obsidian-pdf-digital-signature/`, rechargez Obsidian et activez le plugin dans les paramètres des plugins communautaires. Vous pouvez aussi ajouter ce dépôt avec BRAT.
+Dans Obsidian pour ordinateur, ouvrez **Paramètres → Plugins communautaires**, recherchez **PDF Digital Signature**, puis cliquez sur **Installer** et **Activer**. C’est la méthode recommandée.
+
+Pour une installation manuelle, téléchargez `main.js`, `manifest.json` et `styles.css` depuis la même [version publiée](https://github.com/Benhaman9/obsidian-pdf-digital-signature/releases). Copiez-les dans `.obsidian/plugins/pdf-digital-signature/`, relancez Obsidian et activez le plugin. Vous pouvez aussi ajouter ce dépôt avec BRAT.
 
 ## Utilisation
 

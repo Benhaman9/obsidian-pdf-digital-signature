@@ -115,7 +115,7 @@ La firma permite comprobar si el contenido firmado ha cambiado. La confianza en 
 
 ### Método 3: Instalación Manual
 1. Descarga `main.js`, `manifest.json` y `styles.css` desde la sección de [Releases](https://github.com/Benhaman9/obsidian-pdf-digital-signature/releases).
-2. Crea una carpeta llamada `obsidian-pdf-digital-signature` en la ruta `.obsidian/plugins/` de tu bóveda.
+2. Crea una carpeta llamada `pdf-digital-signature` en la ruta `.obsidian/plugins/` de tu bóveda.
 3. Copia los 3 archivos dentro de esa carpeta.
 4. Reinicia Obsidian y activa el plugin en **Community plugins**.
 

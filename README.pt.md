@@ -91,7 +91,7 @@ A assinatura permite verificar se o conteúdo assinado foi alterado. A confianç
 
 ## 🛠️ Instalação
 
-### Método 1: Plugins da Comunidade do Obsidian (Recomendado após aprovação)
+### Método 1: Plugins da Comunidade do Obsidian (Recomendado)
 1. Abra **Configurações** ➔ **Plugins da comunidade**.
 2. Busque por **PDF Digital Signature**.
 3. Clique em **Instalar** e depois em **Ativar**.

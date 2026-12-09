@@ -91,7 +91,7 @@ La firma permette di verificare se il contenuto firmato è cambiato. La fiducia 
 
 ## 🛠️ Installazione
 
-### Metodo 1: Plugin della Community di Obsidian (Consigliato dopo l'approvazione)
+### Metodo 1: Plugin della Community di Obsidian (Consigliato)
 1. Vai su **Impostazioni** ➔ **Plugin della community**.
 2. Cerca **PDF Digital Signature**.
 3. Clicca su **Installa**, quindi su **Attiva**.
